@@ -1,0 +1,40 @@
+CHECKLISTA PRZED WRZUCENIEM PROJEKTU DO REPO
+
+CO WRZUCAC DO REPO:
+- backend/
+- frontend/
+- README.md
+- .github/copilot-instructions.md
+- .env.example
+- inne pliki konfiguracyjne potrzebne do uruchomienia projektu
+
+CZEGO NIE WRZUCAC DO REPO:
+- backend/.env
+- plikow z prawdziwymi sekretami i kluczami API
+- node_modules/
+- .venv/
+- dist/
+- build/
+- lokalnej bazy SQLite, jesli nie chcesz przenosic danych
+
+CHECKLISTA PRZED COMMITEM:
+- sprawdz, czy .env.example ma wszystkie potrzebne zmienne
+- sprawdz, czy .env nie jest dodany do repo
+- sprawdz, czy nie ma przypadkowo kluczy API w kodzie
+- sprawdz, czy backend uruchamia sie lokalnie
+- sprawdz, czy frontend uruchamia sie lokalnie
+- sprawdz, czy README ma krotkie instrukcje uruchomienia
+- jesli chcesz zachowac dane, skopiuj plik bazy SQLite
+
+JAK URUCHOMIC NA NOWYM LAPTOPIE:
+- sklonuj repo
+- skopiuj backend/.env.example do backend/.env
+- uzupelnij DATABASE_URL, JWT_SECRET_KEY i TMDB_API_KEY
+- uruchom backend
+- uruchom frontend
+- otworz aplikacje w przegladarce
+
+UWAGA O DANYCH:
+- konta, watchlista i notatki sa zapisane w bazie danych
+- jesli nie skopiujesz pliku bazy, dane nie pojawia sie na nowym laptopie
+- TMDB_API_KEY trzeba wpisac ponownie, jesli nie przenosisz swojego .env
