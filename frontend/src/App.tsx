@@ -11,7 +11,7 @@ import {
   loginUser,
   registerUser,
   searchMovies,
-  
+
   updateWatchlistItem,
 } from './lib/api';
 import type { AuthMode, MovieDetail, MovieSummary, UserProfile, WatchlistItem } from './types';
@@ -268,7 +268,7 @@ function Footer({ onNavigate }: { onNavigate?: (view: string) => void }) {
           <p className="footer-desc">Śledź, zapisuj i zarządzaj swoimi ulubionymi filmami. Projekt edukacyjny oparty o React i FastAPI.</p>
         </div>
 
-          <div className="footer-column footer-column--links">
+        <div className="footer-column footer-column--links">
           <h4>Szybkie linki</h4>
           <button type="button" className="footer-link" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Strona główna</button>
           <button type="button" className="footer-link" onClick={() => document.getElementById('filmy')?.scrollIntoView({ behavior: 'smooth' })}>Filmy</button>
@@ -277,13 +277,13 @@ function Footer({ onNavigate }: { onNavigate?: (view: string) => void }) {
         <div className="footer-column footer-column--icons">
           <div className="footer-icons" aria-hidden>
             <a className="icon-link" href="#" aria-label="GitHub (placeholder)">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 0.5C5.65.5.75 5.4.75 11.75c0 4.85 3.15 8.95 7.52 10.4.55.1.75-.24.75-.53v-1.87c-3.06.66-3.7-1.48-3.7-1.48-.5-1.27-1.22-1.61-1.22-1.61-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.72.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.42 0-1.2.43-2.18 1.13-2.95-.12-.28-.5-1.4.1-2.92 0 0 .92-.3 3.02 1.12.87-.24 1.8-.36 2.73-.36.93 0 1.86.12 2.73.36 2.1-1.42 3.02-1.12 3.02-1.12.6 1.52.22 2.64.1 2.92.7.77 1.13 1.75 1.13 2.95 0 4.2-2.57 5.14-5.02 5.41.39.33.73.98.73 1.98v2.94c0 .29.2.64.76.53 4.37-1.45 7.52-5.55 7.52-10.4C23.25 5.4 18.35.5 12 .5z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 0.5C5.65.5.75 5.4.75 11.75c0 4.85 3.15 8.95 7.52 10.4.55.1.75-.24.75-.53v-1.87c-3.06.66-3.7-1.48-3.7-1.48-.5-1.27-1.22-1.61-1.22-1.61-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.72.38-1.2.7-1.48-2.44-.28-5-1.22-5-5.42 0-1.2.43-2.18 1.13-2.95-.12-.28-.5-1.4.1-2.92 0 0 .92-.3 3.02 1.12.87-.24 1.8-.36 2.73-.36.93 0 1.86.12 2.73.36 2.1-1.42 3.02-1.12 3.02-1.12.6 1.52.22 2.64.1 2.92.7.77 1.13 1.75 1.13 2.95 0 4.2-2.57 5.14-5.02 5.41.39.33.73.98.73 1.98v2.94c0 .29.2.64.76.53 4.37-1.45 7.52-5.55 7.52-10.4C23.25 5.4 18.35.5 12 .5z" /></svg>
             </a>
             <a className="icon-link" href="#" aria-label="LinkedIn (placeholder)">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 8.99h4.5V24h-4.5V8.99zM9.48 8.99h4.32v2.05h.06c.6-1.14 2.06-2.34 4.24-2.34 4.54 0 5.38 2.99 5.38 6.87V24h-4.5v-7.13c0-1.7-.03-3.89-2.37-3.89-2.38 0-2.75 1.86-2.75 3.78V24h-4.5V8.99z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 8.99h4.5V24h-4.5V8.99zM9.48 8.99h4.32v2.05h.06c.6-1.14 2.06-2.34 4.24-2.34 4.54 0 5.38 2.99 5.38 6.87V24h-4.5v-7.13c0-1.7-.03-3.89-2.37-3.89-2.38 0-2.75 1.86-2.75 3.78V24h-4.5V8.99z" /></svg>
             </a>
             <a className="icon-link" href="#" aria-label="Twitter (placeholder)">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.56c-.89.39-1.84.65-2.84.77a4.94 4.94 0 0 0 2.17-2.72 9.86 9.86 0 0 1-3.13 1.2 4.92 4.92 0 0 0-8.39 4.48A13.96 13.96 0 0 1 1.67 3.15a4.92 4.92 0 0 0 1.52 6.57c-.8-.03-1.56-.25-2.22-.62v.06c0 2.28 1.62 4.18 3.77 4.62a4.93 4.93 0 0 1-2.21.08 4.93 4.93 0 0 0 4.6 3.42A9.87 9.87 0 0 1 0 19.54a13.94 13.94 0 0 0 7.55 2.21c9.05 0 14-7.5 14-14v-.64A9.98 9.98 0 0 0 24 4.56z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.56c-.89.39-1.84.65-2.84.77a4.94 4.94 0 0 0 2.17-2.72 9.86 9.86 0 0 1-3.13 1.2 4.92 4.92 0 0 0-8.39 4.48A13.96 13.96 0 0 1 1.67 3.15a4.92 4.92 0 0 0 1.52 6.57c-.8-.03-1.56-.25-2.22-.62v.06c0 2.28 1.62 4.18 3.77 4.62a4.93 4.93 0 0 1-2.21.08 4.93 4.93 0 0 0 4.6 3.42A9.87 9.87 0 0 1 0 19.54a13.94 13.94 0 0 0 7.55 2.21c9.05 0 14-7.5 14-14v-.64A9.98 9.98 0 0 0 24 4.56z" /></svg>
             </a>
           </div>
         </div>
@@ -375,7 +375,7 @@ function App() {
   });
   const [navUserOpen, setNavUserOpen] = useState(false);
   const [sortBy, setSortBy] = useState<'relevance' | 'release_desc' | 'release_asc' | 'rating_desc' | 'rating_asc'>('relevance');
-  const [filterType, setFilterType] = useState<'all' | 'movies' | 'tv' | 'people'>('all');
+  const [filterType, setFilterType] = useState<'all' | 'watched' | 'unwatched'>('all');
   const [sortOpen, setSortOpen] = useState(false);
   const [filterOpen, setFilterOpen] = useState(false);
   const sortOptions = [
@@ -387,9 +387,8 @@ function App() {
   ];
   const filterOptions = [
     { value: 'all', label: 'Wszystkie' },
-    { value: 'movies', label: 'Filmy' },
-    { value: 'tv', label: 'Seriale' },
-    { value: 'people', label: 'Osoby' },
+    { value: 'watched', label: 'Obejrzane' },
+    { value: 'unwatched', label: 'Nieobejrzane' },
   ];
   const [recentlyAddedMovieIds, setRecentlyAddedMovieIds] = useState<number[]>([]);
   const [pulsingMovieIds, setPulsingMovieIds] = useState<number[]>([]);
@@ -648,7 +647,7 @@ function App() {
     }
   };
 
-  
+
 
   const openSearchResults = (query: string) => {
     const nextUrl = `${window.location.pathname}?search=${encodeURIComponent(query)}`;
@@ -684,6 +683,12 @@ function App() {
     setProfile(null);
     setStatusMessage('Wylogowano.');
     setNavUserOpen(false);
+
+    window.history.pushState({}, '', window.location.pathname);
+    setSearchQuery('');
+    setViewMode('home');
+    setSelectedMovie(null);
+    setMovieDetail(null);
   };
 
   const clearMessages = () => {
@@ -725,7 +730,13 @@ function App() {
   const getWatchlistItemByMovieId = (tmdbId: number) => watchlist.find((item) => item.movie.tmdb_id === tmdbId) ?? null;
 
   const visibleWatchlistItems = (() => {
-    const copy = [...watchlist];
+    let copy = [...watchlist];
+
+    if (filterType === 'watched') {
+      copy = copy.filter((item) => item.watched);
+    } else if (filterType === 'unwatched') {
+      copy = copy.filter((item) => !item.watched);
+    }
 
     if (sortBy === 'release_desc') {
       copy.sort((a, b) => (b.movie.release_date || '').localeCompare(a.movie.release_date || ''));
@@ -915,7 +926,7 @@ function App() {
     }
   };
 
-  
+
 
   const visibleMovies = results.length > 0 ? results : popularMovies;
   const heroImage = FALLBACK_HERO_IMAGE;
@@ -934,7 +945,7 @@ function App() {
               <div className="nav-user">
                 <button type="button" className="nav-user-button" onClick={() => setNavUserOpen((s) => !s)}>
                   <span className="avatar" aria-hidden>
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2" /><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                   </span>
                   <span className="nav-username">{profile.display_name}</span>
                 </button>
@@ -955,7 +966,14 @@ function App() {
             )}
 
             <button type="button" className="nav-link" onClick={goHome}>Home</button>
-            <button type="button" className="nav-link" onClick={() => goWatchlist()}>Lista</button>
+            <button type="button" className="nav-link" onClick={() => {
+              if (!profile) {
+                openAuth('login');
+                return;
+              }
+
+              goWatchlist();
+            }}>Lista</button>
 
             <form className="nav-search" onSubmit={handleSearch}>
               <input
@@ -1166,12 +1184,24 @@ function App() {
       const copy = [...searchResults];
 
       // filtering (data model currently only contains movies, but keep placeholder)
-      if (filterType === 'movies') {
-        // no-op (all items are movies)
-      } else if (filterType === 'tv') {
-        // no TV data in the local catalog — keep as-is
-      } else if (filterType === 'people') {
-        // no people data — keep as-is
+      if (filterType === 'watched') {
+        return copy.filter((movie) =>
+          watchlist.some(
+            (item) =>
+              item.movie.tmdb_id === movie.tmdb_id &&
+              item.watched,
+          ),
+        );
+      }
+
+      if (filterType === 'unwatched') {
+        return copy.filter((movie) =>
+          !watchlist.some(
+            (item) =>
+              item.movie.tmdb_id === movie.tmdb_id &&
+              item.watched,
+          ),
+        );
       }
 
       // sorting
@@ -1200,7 +1230,7 @@ function App() {
               <div className="nav-user">
                 <button type="button" className="nav-user-button" onClick={() => setNavUserOpen((s) => !s)}>
                   <span className="avatar" aria-hidden>
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2" /><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                   </span>
                   <span className="nav-username">{profile.display_name}</span>
                 </button>
@@ -1221,7 +1251,7 @@ function App() {
             )}
 
             <button type="button" className="nav-link nav-link--muted" onClick={goHome}>Home</button>
-            <button type="button" className="nav-link nav-link--muted">Lista</button>
+            <button type="button" className="nav-link nav-link--muted" onClick={goWatchlist}>Lista</button>
             <form className="nav-search nav-search--search-page" onSubmit={handleSearch}>
               <input
                 type="search"
@@ -1344,7 +1374,7 @@ function App() {
               <div className="nav-user">
                 <button type="button" className="nav-user-button" onClick={() => setNavUserOpen((s) => !s)}>
                   <span className="avatar" aria-hidden>
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2" /><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                   </span>
                   <span className="nav-username">{profile.display_name}</span>
                 </button>
@@ -1365,7 +1395,14 @@ function App() {
             )}
 
             <button type="button" className="nav-link" onClick={goHome}>Home</button>
-            <button type="button" className="nav-link" onClick={() => goWatchlist()}>Lista</button>
+            <button type="button" className="nav-link" onClick={() => {
+              if (!profile) {
+                openAuth('login');
+                return;
+              }
+
+              goWatchlist();
+            }}>Lista</button>
             <form className="nav-search" onSubmit={handleSearch}>
               <input
                 type="search"
@@ -1445,7 +1482,7 @@ function App() {
                         onClick={(e) => { e.stopPropagation(); openEditNote(item); }}
                         aria-label="Edytuj notatkę"
                       >
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" /></svg>
                       </button>
                       {item.note ? (
                         <span className="note-badge">Notatka
@@ -1458,26 +1495,39 @@ function App() {
                       <div className="watchlist-card-actions">
                         <button type="button" className={`icon-button heart-button ${item.liked ? 'liked' : ''}`} onClick={() => handleToggleLiked(item)} aria-label={item.liked ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}>
                           {item.liked ? (
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12.1 21.35l-1.1-1.01C5.14 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.54 0 3.04.99 3.57 2.36h1.87C13.46 4.99 14.96 4 16.5 4 19 4 21 6 21 8.5c0 3.78-3.14 6.86-8.9 11.84l-1 1.01z"/></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12.1 21.35l-1.1-1.01C5.14 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.54 0 3.04.99 3.57 2.36h1.87C13.46 4.99 14.96 4 16.5 4 19 4 21 6 21 8.5c0 3.78-3.14 6.86-8.9 11.84l-1 1.01z" /></svg>
                           ) : (
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z" /></svg>
                           )}
                         </button>
 
                         <button type="button" className={`icon-button eye-button ${item.watched ? 'watched' : ''}`} onClick={() => void handleToggleWatched(item)} disabled={loading} aria-label={item.watched ? 'Oznacz jako nieobejrzane' : 'Oznacz jako obejrzane'}>
                           {/* eye svg */}
                           {item.watched ? (
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 6a9.77 9.77 0 0 0-8 4.5A9.77 9.77 0 0 0 12 15a9.77 9.77 0 0 0 8-4.5A9.77 9.77 0 0 0 12 6zm0 7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 6a9.77 9.77 0 0 0-8 4.5A9.77 9.77 0 0 0 12 15a9.77 9.77 0 0 0 8-4.5A9.77 9.77 0 0 0 12 6zm0 7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" /></svg>
                           ) : (
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" /><circle cx="12" cy="12" r="3" /></svg>
                           )}
                         </button>
 
                         <button type="button" className="icon-button delete-button" onClick={() => void handleRemove(item.id)} disabled={loading} aria-label="Usuń z listy">
-                          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+                          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="3 6 5 6 21 6" /><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" /><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" /></svg>
                         </button>
                       </div>
                       <h3 className="watchlist-card-title">{item.movie.title}</h3>
+
+                      <p
+                        className="watchlist-note-preview"
+                        onClick={() => {
+                          setNoteEditingId(item.id);
+                          setNoteDraft(item.note ?? '');
+                        }}
+                      >
+                        {item.note?.trim()
+                          ? `📝 ${item.note.slice(0, 40)}${item.note.length > 40 ? '...' : ''}`
+                          : '📝 Dodaj notatkę'}
+                      </p>
+
                       {noteEditingId === item.id ? (
                         <div className="note-editor">
                           <textarea className="note-textarea" value={noteDraft} onChange={(e) => setNoteDraft(e.target.value)} maxLength={500} rows={3} />
@@ -1495,8 +1545,8 @@ function App() {
               <p className="empty-state">Lista jest jeszcze pusta. Dodaj pierwszy film z galerii.</p>
             )
           ) : (
-              <p className="empty-state">Zaloguj się, aby zobaczyć i zarządzać własną listą filmów.</p>
-            )}
+            <p className="empty-state">Zaloguj się, aby zobaczyć i zarządzać własną listą filmów.</p>
+          )}
         </main>
         <Footer onNavigate={goWatchlist} />
       </div>
@@ -1521,7 +1571,7 @@ function App() {
             <div className="nav-user">
               <button type="button" className="nav-user-button" onClick={() => setNavUserOpen((s) => !s)}>
                 <span className="avatar" aria-hidden>
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.2" /><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
                 </span>
                 <span className="nav-username">{profile.display_name}</span>
               </button>
@@ -1541,7 +1591,15 @@ function App() {
             </>
           )}
 
-          <button type="button" className="nav-link" onClick={() => goWatchlist()}>Lista</button>
+          <button type="button" className="nav-link" onClick={goHome}>Home</button>
+          <button type="button" className="nav-link" onClick={() => {
+            if (!profile) {
+              openAuth('login');
+              return;
+            }
+
+            goWatchlist();
+          }}>Lista</button>
 
           <form className="nav-search" onSubmit={handleSearch}>
             <input
@@ -1685,16 +1743,35 @@ function App() {
               {authMode === 'register' ? (
                 <label>
                   <span>Imię użytkownika</span>
-                  <input value={displayName} onChange={(event) => setDisplayName(event.target.value)} required minLength={2} />
+                  <input
+                    value={displayName}
+                    onChange={(event) => setDisplayName(event.target.value)}
+                    required
+                    minLength={3}
+                    title="Nazwa użytkownika musi mieć co najmniej 3 znaki."
+                  />
                 </label>
               ) : null}
               <label>
                 <span>Email</span>
-                <input type="email" value={email} onChange={(event) => setEmail(event.target.value)} required />
+                <input
+                  type="email"
+                  value={email}
+                  onChange={(event) => setEmail(event.target.value)}
+                  required
+                  title="Podaj poprawny adres e-mail."
+                />
               </label>
               <label>
                 <span>Hasło</span>
-                <input type="password" value={password} onChange={(event) => setPassword(event.target.value)} required minLength={8} />
+                <input
+                  type="password"
+                  value={password}
+                  onChange={(event) => setPassword(event.target.value)}
+                  required
+                  minLength={8}
+                  title="Hasło musi mieć co najmniej 8 znaków."
+                />
               </label>
               <button type="submit" className="hero-button" disabled={loading}>
                 {authMode === 'register' ? 'Utwórz konto' : 'Zaloguj się'}

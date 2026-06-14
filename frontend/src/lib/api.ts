@@ -24,7 +24,17 @@ async function requestJson<T>(path: string, options: RequestInit = {}, token?: s
 
   if (!response.ok) {
     const message = data && typeof data === 'object' && 'detail' in data ? String(data.detail) : 'Wystąpił błąd';
-    throw new Error(message);
+    let errorMessage = message;
+
+    if (message.includes('Invalid credentials')) {
+      errorMessage = 'Nieprawidłowy email lub hasło.';
+    } else if (message.includes('Email already registered')) {
+      errorMessage = 'Konto z tym adresem e-mail już istnieje.';
+    } else if (message.includes('TMDB API key is not configured')) {
+      errorMessage = 'Brak konfiguracji klucza TMDB.';
+    }
+
+    throw new Error(errorMessage);
   }
 
   return data as T;
