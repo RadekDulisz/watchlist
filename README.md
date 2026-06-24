@@ -21,7 +21,6 @@ Projekt składa się z:
 - [Uwierzytelnianie i bezpieczeństwo](#uwierzytelnianie-i-bezpieczeństwo)
 - [Synchronizacja danych](#synchronizacja-danych)
 - [Najczęstsze problemy](#najczęstsze-problemy)
-- [Co wrzucać / czego nie wrzucać do repo](#co-wrzucać--czego-nie-wrzucać-do-repo)
 
 ---
 
